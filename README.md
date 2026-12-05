@@ -78,11 +78,11 @@ page, delta = 0, missing frames, empty file, unknown keyword.
 
 ## Who wrote what
 
-- Member 1 (NAME, REG NO): nano README.md
-- Member 2 (NAME, REG NO): nano README.md
+- Group Leader (Sara Ilyas, 531327): nano README.md
+- Group Member (Quratulain Afzal, 524410): nano README.md
 
 ## References
 
 - A. Silberschatz, P. B. Galvin, G. Gagne, *Operating System Concepts*,
   Virtual-Memory chapter, sections on Thrashing and the Working-Set Model
-  (add the exact section numbers from your edition).
+  
