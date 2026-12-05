@@ -29,3 +29,27 @@ int wset_size(const Process *p, int t, int delta)
     }
     return count;
 }
+
+/*
+ * wset_snapshot - fill `out` with the working-set sizes of all processes
+ * at time t, the total demand D and whether the system is thrashing.
+ * A process whose reference string is shorter than t+1 has already
+ * finished, so it demands 0 frames.
+ */
+void wset_snapshot(const Config *cfg, int t, Snapshot *out)
+{
+    out->t = t;
+    out->demand = 0;
+
+    for (int i = 0; i < cfg->nprocs; i++) {
+        if (t < cfg->procs[i].len) {
+            out->wss[i] = wset_size(&cfg->procs[i], t, cfg->delta);
+        } else {
+            out->wss[i] = 0;
+        }
+        out->demand += out->wss[i];
+    }
+
+    /* Thrashing when total demand D exceeds the available frames m. */
+    out->thrashing = (out->demand > cfg->frames) ? 1 : 0;
+}
