@@ -1,0 +1,4 @@
+delta=10 frames=4
+t=0   P1=1  D=1  ok
+t=1   P1=2  D=2  ok
+t=2   P1=3  D=3  ok

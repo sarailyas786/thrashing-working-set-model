@@ -1,0 +1,9 @@
+delta=3 frames=8
+t=0   P1=1 P2=1  D=2  ok
+t=1   P1=2 P2=1  D=3  ok
+t=2   P1=2 P2=2  D=4  ok
+t=3   P1=2 P2=2  D=4  ok
+t=4   P1=2 P2=2  D=4  ok
+t=5   P1=2 P2=2  D=4  ok
+t=6   P1=2 P2=2  D=4  ok
+t=7   P1=2 P2=2  D=4  ok
